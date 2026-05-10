@@ -1,0 +1,440 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;1,600&family=Open+Sans:ital,wght@1,600&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+/**Index**/
+body {
+    background-image: url('img/fondo.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+}
+
+section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+header {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+header .logo {
+    color: #fff;
+    font-size: 1.5em;
+    text-decoration: none;
+    text-transform: uppercase;
+    background: #00cece; 
+    border-radius: 5px;
+    padding: 0 10px;
+    font-family: 'Lora', serif;
+    font-weight: 600;
+}
+
+header .logo:hover {
+    color: #00cece; 
+    background: #fff;
+    transition: 0.5s;
+}
+
+header .navbar {
+    position: relative;
+    display: flex;
+}
+
+header .navbar li {
+    list-style: none;
+    margin-left: 30px;
+}
+
+header .navbar li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    padding: 10px;
+    transition: 0.3s;
+    font-size: 0.9em;
+    text-transform: uppercase;
+}
+
+header .navbar li a:hover {
+    border-bottom: 5px solid #00cece; 
+    padding: 2px;
+}
+
+.contenido {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    text-align: center; 
+}
+
+.contenido .tituloBox {
+    position: relative;
+    max-width: 800px; 
+    z-index: 5;
+}
+
+.contenido .tituloBox h2 {
+    font-size: 4em;
+    text-transform: uppercase;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.contenido .tituloBox h2 span {
+    background: #00cece;
+    color: white;
+    padding: 0 15px;
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+.contenido .tituloBox p {
+    font-size: 1.4em;
+    line-height: 1.5;
+    color: white;
+    font-family: 'Lora', serif;
+    font-weight: 300;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+.contenido .tituloBox a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #00cece; 
+    background: #fff;
+    padding: 15px 30px; 
+    border-radius: 25px;
+    letter-spacing: 2px;
+    transition: 0.5s;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.contenido .tituloBox a:hover {
+    color: #fff;
+    background: #00cece; 
+    transition: 0.5s;
+    transform: scale(1.05); 
+}
+
+.copyright {
+    position: absolute;
+    bottom: 0px;
+    left: 100px; 
+    margin-bottom: 20px;
+    padding: 0 100px 30px;
+    z-index: 5;
+}
+
+.copyright p {
+    color: #fff;
+    text-align: left;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.redesSociales {
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px 30px;
+    list-style: none;
+    z-index: 5;
+}
+
+.redesSociales li {
+    padding: 10px;
+}
+
+.redesSociales li a {
+    color: white;
+    font-size: 2.5em;
+    transition: 0.3s;
+}
+
+.redesSociales li:hover a {
+    color: #00cece; 
+}
+
+.circulo {
+    position: absolute;
+    top: 0px;
+    right: 0px; 
+    background: rgba(2, 112, 108, 0.2);
+    clip-path: circle(650px at right 800px);
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+/**Info**/
+.sobre-mi-box {
+    background: rgba(0, 0, 0, 0.5); 
+    padding: 40px 50px;
+    border-radius: 15px;
+    max-width: 800px;
+    text-align: left; 
+    border-left: 5px solid #00cece; 
+    z-index: 5;
+}
+
+.sobre-mi-box h2 {
+    color: #00cece;
+    font-size: 3em;
+    font-family: 'Lora', serif;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.sobre-mi-box p {
+    color: #fff;
+    font-size: 1.2em;
+    line-height: 1.8;
+    font-family: 'Open Sans', sans-serif;
+    margin-bottom: 15px;
+    font-weight: 300;
+}
+
+.sobre-mi-box strong {
+    color: #00cece;
+    font-weight: 600;
+}
+
+/**CV**/
+.btn-container {
+    margin-top: 35px;
+    text-align: center; 
+}
+
+.btn-descarga {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    background: #00cece;
+    padding: 15px 35px;
+    border-radius: 30px;
+    letter-spacing: 1.5px;
+    transition: 0.4s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; 
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.btn-descarga ion-icon {
+    font-size: 1.6em;
+}
+
+.btn-descarga:hover {
+    color: #00cece;
+    background: #fff;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 206, 206, 0.6);
+}
+
+/**Proyectos**/
+.titulo-seccion {
+    color: white;
+    font-size: 3em;
+    font-family: 'Lora', serif;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.contenedor-proyectos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+    max-width: 1200px;
+    z-index: 5;
+}
+
+.tarjeta-proyecto {
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 30px;
+    width: 320px;
+    text-align: left;
+    backdrop-filter: blur(5px);
+    border-top: 4px solid #00cece;
+    transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.tarjeta-proyecto:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 206, 206, 0.2);
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.icono-proyecto {
+    color: #00cece;
+    font-size: 3.5em;
+    margin-bottom: 15px;
+}
+
+.tarjeta-proyecto h3 {
+    color: #fff;
+    font-family: 'Lora', serif;
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+
+.tarjeta-proyecto p {
+    color: #ddd;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    flex-grow: 1; 
+}
+
+.etiquetas {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.etiquetas span {
+    background: rgba(0, 206, 206, 0.2);
+    color: #00cece;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8em;
+    font-weight: 600;
+    border: 1px solid #00cece;
+}
+
+.btn-container-proyecto {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.btn-proyecto {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #fff;
+    background: #00cece;
+    padding: 12px 20px;
+    border-radius: 25px;
+    letter-spacing: 1px;
+    transition: 0.4s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: 600;
+    font-size: 0.9em;
+    width: 100%; 
+}
+
+.btn-proyecto ion-icon {
+    font-size: 1.4em;
+}
+
+.btn-proyecto:hover {
+    background: #fff;
+    color: #00cece;
+    box-shadow: 0 0 12px rgba(0, 206, 206, 0.6);
+}
+
+.contenido.contenido-proyectos {
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+.titulo-seccion {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+/**Contacto**/
+.titulo-seccion {
+    color: white;
+    font-size: 3em;
+    font-family: 'Lora', serif;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.contacto-box {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 500px; 
+    border-top: 4px solid #00cece;
+}
+
+.input-group {
+    margin-bottom: 15px; 
+    text-align: left;
+}
+
+.input-group label {
+    display: block; 
+    color: #00cece;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+¡.input-group input, .input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #00cece;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.btn-enviar {
+    width: 100%;
+    background: #00cece;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background: white;
+    color: #00cece;
+}
